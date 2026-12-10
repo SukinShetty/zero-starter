@@ -1,0 +1,1 @@
+Workshop idea: build a reading buddy that notices a new text file and proposes one useful takeaway.

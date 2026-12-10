@@ -1,0 +1,10 @@
+# ONE-LINE MODEL SWITCH (use a tool-capable model available to your account).
+model = "anthropic/claude-sonnet-4-5"
+# model = "openai/gpt-4.1-mini"
+# model = "openrouter/anthropic/claude-sonnet-4.5"
+
+max_steps = 6
+# Relative paths are resolved against THIS config file, not the current shell.
+workspace = "workspace"
+data_dir = "data"
+task = "Help me turn workshop ideas into useful notes. Read first, propose one small action, and only claim success when the tool succeeds."

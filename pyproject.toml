@@ -1,0 +1,26 @@
+[project]
+name = "zero-starter"
+version = "0.1.0"
+description = "A small persistent agent for a 60-minute workshop"
+requires-python = ">=3.12"
+dependencies = [
+    "jsonschema>=4.26.0",
+    "python-dotenv>=1.2.4",
+]
+
+[project.scripts]
+zero-starter = "zero_starter.__main__:main"
+
+[project.optional-dependencies]
+live = [
+    "litellm>=1.113.1",
+]
+
+[build-system]
+requires = ["uv_build>=0.12.13,<0.13.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]

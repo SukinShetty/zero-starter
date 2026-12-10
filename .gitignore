@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+.pytest_cache/
+*.egg-info/
+dist/
+data/
+workspace/*
+!workspace/welcome.txt
+.DS_Store
