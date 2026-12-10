@@ -1,7 +1,7 @@
 # ONE-LINE MODEL SWITCH (use a tool-capable model available to your account).
-model = "anthropic/claude-sonnet-4-5"
+model = "anthropic/claude-sonnet-5-5"
 # model = "openai/gpt-4.1-mini"
-# model = "openrouter/anthropic/claude-sonnet-4.5"
+# model = "openrouter/anthropic/claude-sonnet-5.5"
 
 max_steps = 6
 # Relative paths are resolved against THIS config file, not the current shell.

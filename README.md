@@ -103,9 +103,9 @@ Change **only the `model = ...` line** in `config.toml`:
 
 | Provider | Example model line | Key in `.env` |
 | --- | --- | --- |
-| Anthropic | `model = "anthropic/claude-sonnet-4-5"` | `ANTHROPIC_API_KEY` |
+| Anthropic | `model = "anthropic/claude-sonnet-5-5"` | `ANTHROPIC_API_KEY` |
 | OpenAI | `model = "openai/gpt-4.1-mini"` | `OPENAI_API_KEY` |
-| OpenRouter | `model = "openrouter/anthropic/claude-sonnet-4.5"` | `OPENROUTER_API_KEY` |
+| OpenRouter | `model = "openrouter/anthropic/claude-sonnet-5.5"` | `OPENROUTER_API_KEY` |
 
 Use a tool-capable model currently available to your account; replace the example
 ID when needed. Keep exactly one active model line. Provider billing is separate
